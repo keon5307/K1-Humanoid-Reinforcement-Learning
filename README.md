@@ -19,9 +19,7 @@
 
 ## 전체 주행 영상
 
-[![최종 Split_DualHurdle 시연 영상](videos/preview.jpg)](videos/k1_split_dual_hurdle.mp4)
-
-[**전체 무편집 시연 MP4 (2분 13초)**](videos/k1_split_dual_hurdle.mp4) — Native MuJoCo, 성공 사례 spawn seed 0. 공식 GPU 반복 평가와 다른 시연 환경이며, 성공 시드를 선택한 영상이므로 반복 성능을 대변하지 않는다. 영상은 해상도와 비트레이트만 낮춘 공개용 복사본이다.
+https://github.com/user-attachments/assets/efc6f5d4-132c-48f0-9046-9a6de4f9a28d
 
 ## 연구 배경과 나의 판단
 
