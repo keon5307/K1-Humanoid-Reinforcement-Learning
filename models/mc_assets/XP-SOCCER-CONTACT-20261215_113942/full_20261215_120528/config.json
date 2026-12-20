@@ -1,0 +1,45 @@
+{
+  "envs": 32,
+  "seed": 260001,
+  "actor_sha256": "9412f62431693cbc85a2eda47c0f77511c04a5621bc63c41b074e2abe010d90c",
+  "actor_parity": 9.5367431640625e-06,
+  "actions": [
+    [
+      0.06,
+      0.6
+    ],
+    [
+      0.0,
+      0.6
+    ],
+    [
+      0.03,
+      0.6
+    ],
+    [
+      0.09,
+      0.6
+    ],
+    [
+      0.06,
+      0.45
+    ],
+    [
+      0.06,
+      0.75
+    ]
+  ],
+  "bins": {
+    "relative_x_m": 0.05,
+    "yaw_rad": 0.12,
+    "ball_x_m": 0.04
+  },
+  "source": "/root/k1_experiments/XP-SOCCER-CONTACT-20261215_113942",
+  "q_sha256": "630c8f4155676392943d018c2311f3fdc581b548881e7687209e722d6308971d",
+  "mc_sha256": "ef5e6beb6726608807aa774be81dd000171b5de025616b4956877f9c915c559d",
+  "best_fixed": 2,
+  "unseen_state": "action 0 (same as frozen argmax for all-zero unseen rows)",
+  "respawn": "official automatic 1s",
+  "max_lap_time": 180,
+  "stuck_timeout": 40
+}

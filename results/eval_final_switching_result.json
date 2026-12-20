@@ -1,0 +1,1650 @@
+{
+  "status": "COMPLETE",
+  "seed": 75001,
+  "n_per_mode": 16,
+  "course": {
+    "low_height": 0.143,
+    "low_y": [
+      7.0,
+      5.055555555555555,
+      3.111111111111111
+    ],
+    "high_height": 0.35,
+    "high_y": -2.0,
+    "lap_end_y": -1.0,
+    "bonus_finish_y": -3.5
+  },
+  "initial_match": true,
+  "overflow_count": 0,
+  "sha256": {
+    "/root/NN10_V4/NN10_V4_train_o7aT63EM/best_35cm.pt": "b9ff0ed152b7189bcc70e79412aac9d083485e4fe35fa5285976b34eb04bda17",
+    "/root/NN10_V4/eval_30cm_course.py": "27ab1e8811a0183c5d0d49252258c7e19e62b6a0363e03c7d1849e150f879681",
+    "/root/NN10_V4/SHA256SUMS": "42164c7d0b55a3961f2864885594504d4bdf09503f03e36cb6ad4d876be3bfcd",
+    "/root/NN10_V4/course.sha256": "81151a104125fdf15da2ff30d6dc7d5255832aadbdb5b3835eda45a638234b9a",
+    "/root/NN10_V4/k1_stairs.onnx": "9412f62431693cbc85a2eda47c0f77511c04a5621bc63c41b074e2abe010d90c",
+    "/root/NN10_V4/eval_final_switching.py": "8e0e63b684e1b326112a7d675686d250c3aa3bee2b34969699f19fbeb5dc3b95",
+    "/root/NN02.WxVzWMkh/runtime/XP-SOCCER-CONTACT-20261215_113942/eval/q_values.npy": "630c8f4155676392943d018c2311f3fdc581b548881e7687209e722d6308971d",
+    "/root/NN02.WxVzWMkh/runtime/XP-SOCCER-CONTACT-20261215_113942/eval/visits.npy": "1216d19b27ef1a6964a7379af878a8276bd154a92c2c40cf049c5cdceb4daf2c",
+    "/root/NN02.WxVzWMkh/runtime/XP-SOCCER-CONTACT-20261215_113942/train/q_values.npy": "630c8f4155676392943d018c2311f3fdc581b548881e7687209e722d6308971d",
+    "/root/NN02.WxVzWMkh/runtime/XP-SOCCER-CONTACT-20261215_113942/train/visits.npy": "1216d19b27ef1a6964a7379af878a8276bd154a92c2c40cf049c5cdceb4daf2c",
+    "/root/NN02.WxVzWMkh/runtime/XP-SOCCER-CONTACT-20261215_113942/train/config.json": "1c37dd59c85c8057baab1850ecabc785af326b858c21777a372206bc7665ecb7",
+    "/root/NN02.WxVzWMkh/runtime/XP-STAIRS-EFF02-20261215_164637/policies_A6.json": "0c2e0eb787867374d6d074efd043f7d34c9492b0a021c507d74dfb209eca2913",
+    "/root/NN02.WxVzWMkh/runtime/k1_official_safe_driver.py": "0b8c201aeeb0bbaf88e654cadebce8cb3e3901aca4889e8adf81f455a93db967"
+  },
+  "integrity_verified": true,
+  "modes": {
+    "Single": {
+      "initial": "9dde993745625b612d7d6f04a1fe4784673e42a6cc697f64561ce0b905a49fa7",
+      "course": {
+        "low_height": 0.143,
+        "low_y": [
+          7.0,
+          5.055555555555555,
+          3.111111111111111
+        ],
+        "high_height": 0.35,
+        "high_y": -2.0,
+        "lap_end_y": -1.0,
+        "bonus_finish_y": -3.5
+      },
+      "rows": [
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "bonus",
+          "lap_time_s": "200.62",
+          "split_1_rough_s": "94.26",
+          "split_2_stairs_s": "14.30",
+          "split_3_goal_s": "41.00",
+          "split_4_hurdles_s": "45.50",
+          "split_5_to_finish_s": "5.56",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "209.96",
+          "wall_hits": 26,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 0,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 200.62,
+          "events": [
+            {
+              "t": 101.94,
+              "x": 9.400362014770508,
+              "y": 0.8591077327728271,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 111.46000000000001,
+              "x": 9.196292877197266,
+              "y": 6.757401466369629,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 142.04,
+              "x": 2.3497140407562256,
+              "y": 10.144145011901855,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 152.54,
+              "x": 1.115938663482666,
+              "y": 10.781437873840332,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.07410478591918945,
+            -3.489772081375122
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "107.50",
+          "split_2_stairs_s": "15.84",
+          "split_3_goal_s": "39.62",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 28,
+          "respawns": 0,
+          "fail_reason": "fell",
+          "fail_x": "0.11",
+          "fail_y": "5.32",
+          "slot": 1,
+          "section": "low_2",
+          "dnf_type": "fall",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 115.48,
+              "x": 9.373359680175781,
+              "y": 0.8586533069610596,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 126.26,
+              "x": 9.33843994140625,
+              "y": 6.764251708984375,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 155.70000000000002,
+              "x": 2.345477342605591,
+              "y": 10.081247329711914,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 165.76,
+              "x": 1.1034693717956543,
+              "y": 10.77957820892334,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.1058359146118164,
+            5.298755168914795
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "",
+          "split_2_stairs_s": "",
+          "split_3_goal_s": "",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 0,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 2,
+          "respawns": 0,
+          "fail_reason": "stuck (no progress)",
+          "fail_x": "3.29",
+          "fail_y": "-0.30",
+          "slot": 2,
+          "section": "rough",
+          "dnf_type": "stuck",
+          "lap_s": null,
+          "events": [],
+          "last_live_xy": [
+            3.2889885902404785,
+            -0.2993652820587158
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "bonus",
+          "lap_time_s": "161.90",
+          "split_1_rough_s": "67.92",
+          "split_2_stairs_s": "14.74",
+          "split_3_goal_s": "38.82",
+          "split_4_hurdles_s": "35.06",
+          "split_5_to_finish_s": "5.36",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "170.12",
+          "wall_hits": 16,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 3,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 161.89999999999998,
+          "events": [
+            {
+              "t": 75.2,
+              "x": 9.44761848449707,
+              "y": 0.8586287498474121,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 85.24,
+              "x": 9.264562606811523,
+              "y": 6.762304306030273,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 114.34,
+              "x": 2.349398136138916,
+              "y": 10.271706581115723,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 124.26,
+              "x": 1.2017161846160889,
+              "y": 10.788739204406738,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.2049541473388672,
+            -3.488084554672241
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "finished",
+          "lap_time_s": "180.78",
+          "split_1_rough_s": "79.44",
+          "split_2_stairs_s": "14.24",
+          "split_3_goal_s": "40.38",
+          "split_4_hurdles_s": "41.24",
+          "split_5_to_finish_s": "5.48",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 17,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 4,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 180.78,
+          "events": [
+            {
+              "t": 86.64,
+              "x": 9.47486686706543,
+              "y": 0.8558523654937744,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 96.3,
+              "x": 9.394954681396484,
+              "y": 6.761735916137695,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 125.8,
+              "x": 2.3475403785705566,
+              "y": 10.278511047363281,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 136.5,
+              "x": 1.2189462184906006,
+              "y": 10.78548526763916,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.2154998779296875,
+            -2.4377739429473877
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "bonus",
+          "lap_time_s": "148.20",
+          "split_1_rough_s": "54.60",
+          "split_2_stairs_s": "13.28",
+          "split_3_goal_s": "40.58",
+          "split_4_hurdles_s": "34.42",
+          "split_5_to_finish_s": "5.32",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "158.20",
+          "wall_hits": 18,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 5,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 148.20000000000002,
+          "events": [
+            {
+              "t": 61.56,
+              "x": 9.466560363769531,
+              "y": 0.8563170433044434,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 70.60000000000001,
+              "x": 9.308359146118164,
+              "y": 6.761239051818848,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 99.86,
+              "x": 2.3472676277160645,
+              "y": 10.098562240600586,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 110.96000000000001,
+              "x": 1.1615328788757324,
+              "y": 10.780173301696777,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.15593385696411133,
+            -3.491929769515991
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "finished",
+          "lap_time_s": "155.24",
+          "split_1_rough_s": "59.50",
+          "split_2_stairs_s": "13.44",
+          "split_3_goal_s": "39.70",
+          "split_4_hurdles_s": "37.40",
+          "split_5_to_finish_s": "5.20",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 8,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 6,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 155.23999999999998,
+          "events": [
+            {
+              "t": 66.28,
+              "x": 9.482207298278809,
+              "y": 0.8593177795410156,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 75.52,
+              "x": 9.463418960571289,
+              "y": 6.766439437866211,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 104.72,
+              "x": 2.344697952270508,
+              "y": 10.258591651916504,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 114.56,
+              "x": 1.209883213043213,
+              "y": 10.78908634185791,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.02394390106201172,
+            -3.0981180667877197
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "",
+          "split_2_stairs_s": "",
+          "split_3_goal_s": "",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 0,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 6,
+          "respawns": 0,
+          "fail_reason": "stuck (no progress)",
+          "fail_x": "3.40",
+          "fail_y": "-0.13",
+          "slot": 7,
+          "section": "rough",
+          "dnf_type": "stuck",
+          "lap_s": null,
+          "events": [],
+          "last_live_xy": [
+            3.401066541671753,
+            -0.13524270057678223
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "",
+          "split_2_stairs_s": "",
+          "split_3_goal_s": "",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 0,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 3,
+          "respawns": 0,
+          "fail_reason": "stuck (no progress)",
+          "fail_x": "3.23",
+          "fail_y": "-0.21",
+          "slot": 8,
+          "section": "rough",
+          "dnf_type": "stuck",
+          "lap_s": null,
+          "events": [],
+          "last_live_xy": [
+            3.2328474521636963,
+            -0.21414637565612793
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "103.94",
+          "split_2_stairs_s": "16.06",
+          "split_3_goal_s": "39.38",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 42,
+          "respawns": 0,
+          "fail_reason": "fell",
+          "fail_x": "-0.17",
+          "fail_y": "3.41",
+          "slot": 9,
+          "section": "low_3",
+          "dnf_type": "fall",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 111.34,
+              "x": 9.441730499267578,
+              "y": 0.8556039333343506,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 122.7,
+              "x": 9.362589836120605,
+              "y": 6.766201496124268,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 151.94,
+              "x": 2.348404884338379,
+              "y": 10.182145118713379,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 162.3,
+              "x": 1.1959869861602783,
+              "y": 10.789213180541992,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.15339040756225586,
+            3.3997642993927
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "finished",
+          "lap_time_s": "152.38",
+          "split_1_rough_s": "58.28",
+          "split_2_stairs_s": "15.30",
+          "split_3_goal_s": "39.06",
+          "split_4_hurdles_s": "34.48",
+          "split_5_to_finish_s": "5.26",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 19,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 10,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 152.38000000000002,
+          "events": [
+            {
+              "t": 65.4,
+              "x": 9.453287124633789,
+              "y": 0.8586397171020508,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 76.22,
+              "x": 9.324504852294922,
+              "y": 6.767595291137695,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 104.76,
+              "x": 2.3471522331237793,
+              "y": 10.122088432312012,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 115.16,
+              "x": 1.1577138900756836,
+              "y": 10.780373573303223,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.07290315628051758,
+            -2.9429304599761963
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "59.74",
+          "split_2_stairs_s": "14.12",
+          "split_3_goal_s": "",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 0,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 16,
+          "respawns": 0,
+          "fail_reason": "missed 3_goal,4_hurdles",
+          "fail_x": "-0.02",
+          "fail_y": "-1.00",
+          "slot": 11,
+          "section": "high_hurdle",
+          "dnf_type": "other",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 66.92,
+              "x": 9.471101760864258,
+              "y": 0.8556687831878662,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 76.5,
+              "x": 9.328359603881836,
+              "y": 6.7664642333984375,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 105.46000000000001,
+              "x": 2.3486685752868652,
+              "y": 10.249408721923828,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 115.22,
+              "x": 1.1978516578674316,
+              "y": 10.788705825805664,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.018181324005126953,
+            -0.9992568492889404
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "finished",
+          "lap_time_s": "206.02",
+          "split_1_rough_s": "102.00",
+          "split_2_stairs_s": "15.34",
+          "split_3_goal_s": "41.28",
+          "split_4_hurdles_s": "41.80",
+          "split_5_to_finish_s": "5.60",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 32,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 12,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 206.02,
+          "events": [
+            {
+              "t": 109.66,
+              "x": 9.445053100585938,
+              "y": 0.8579049110412598,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 120.18,
+              "x": 9.331558227539062,
+              "y": 6.761530876159668,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 150.72,
+              "x": 2.348698139190674,
+              "y": 10.153620719909668,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 161.12,
+              "x": 1.2056353092193604,
+              "y": 10.779070854187012,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.14887475967407227,
+            -2.7173922061920166
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "bonus",
+          "lap_time_s": "207.70",
+          "split_1_rough_s": "103.40",
+          "split_2_stairs_s": "14.80",
+          "split_3_goal_s": "39.98",
+          "split_4_hurdles_s": "44.02",
+          "split_5_to_finish_s": "5.50",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "216.74",
+          "wall_hits": 24,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 13,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 207.70000000000002,
+          "events": [
+            {
+              "t": 111.12,
+              "x": 9.411335945129395,
+              "y": 0.8576691150665283,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 121.12,
+              "x": 9.250805854797363,
+              "y": 6.7652082443237305,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 151.04,
+              "x": 2.349149227142334,
+              "y": 10.146204948425293,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 161.14000000000001,
+              "x": 1.1577630043029785,
+              "y": 10.790038108825684,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.3712434768676758,
+            -3.4954206943511963
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "57.80",
+          "split_2_stairs_s": "14.10",
+          "split_3_goal_s": "39.38",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 20,
+          "respawns": 0,
+          "fail_reason": "fell",
+          "fail_x": "0.19",
+          "fail_y": "5.33",
+          "slot": 14,
+          "section": "low_2",
+          "dnf_type": "fall",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 64.98,
+              "x": 9.459775924682617,
+              "y": 0.8584489822387695,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 74.5,
+              "x": 9.29584789276123,
+              "y": 6.764387607574463,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 104.08,
+              "x": 2.3495891094207764,
+              "y": 10.149805068969727,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 114.0,
+              "x": 1.1954429149627686,
+              "y": 10.786529541015625,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.1762542724609375,
+            5.318092346191406
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:39:25",
+          "status": "finished",
+          "lap_time_s": "148.28",
+          "split_1_rough_s": "55.36",
+          "split_2_stairs_s": "13.46",
+          "split_3_goal_s": "44.52",
+          "split_4_hurdles_s": "29.62",
+          "split_5_to_finish_s": "5.32",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 16,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 15,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 148.28,
+          "events": [
+            {
+              "t": 62.440000000000005,
+              "x": 9.451720237731934,
+              "y": 0.8582541942596436,
+              "section": "stairs",
+              "use_residual": false
+            },
+            {
+              "t": 71.38,
+              "x": 9.381155014038086,
+              "y": 6.761199951171875,
+              "section": "zigzag",
+              "use_residual": true
+            },
+            {
+              "t": 100.60000000000001,
+              "x": 2.3499317169189453,
+              "y": 10.223403930664062,
+              "section": "soccer",
+              "use_residual": false
+            },
+            {
+              "t": 110.44,
+              "x": 1.1984169483184814,
+              "y": 10.791086196899414,
+              "section": "return_turn",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.003098011016845703,
+            -3.0844547748565674
+          ]
+        }
+      ],
+      "finished": 9,
+      "completion_rate": 0.5625,
+      "fall_dnf": 3,
+      "stuck_dnf": 3,
+      "other_dnf": 1,
+      "bonus": 4,
+      "dnf_sections": {
+        "low_2": 2,
+        "rough": 3,
+        "low_3": 1,
+        "high_hurdle": 1
+      },
+      "mean_lap_s": 173.45777777777778,
+      "best_lap_s": 148.20000000000002
+    },
+    "Switching": {
+      "initial": "9dde993745625b612d7d6f04a1fe4784673e42a6cc697f64561ce0b905a49fa7",
+      "course": {
+        "low_height": 0.143,
+        "low_y": [
+          7.0,
+          5.055555555555555,
+          3.111111111111111
+        ],
+        "high_height": 0.35,
+        "high_y": -2.0,
+        "lap_end_y": -1.0,
+        "bonus_finish_y": -3.5
+      },
+      "rows": [
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "bonus",
+          "lap_time_s": "136.68",
+          "split_1_rough_s": "31.64",
+          "split_2_stairs_s": "14.12",
+          "split_3_goal_s": "41.46",
+          "split_4_hurdles_s": "43.82",
+          "split_5_to_finish_s": "5.64",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "145.80",
+          "wall_hits": 5,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 0,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 136.68,
+          "events": [
+            {
+              "t": 97.64,
+              "x": -0.002746105194091797,
+              "y": 8.199000358581543,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 133.22,
+              "x": 0.1676931381225586,
+              "y": 2.3063087463378906,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 138.70000000000002,
+              "x": 0.04368114471435547,
+              "y": -0.8051927089691162,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.2702364921569824,
+            -3.489217519760132
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "finished",
+          "lap_time_s": "126.28",
+          "split_1_rough_s": "27.64",
+          "split_2_stairs_s": "15.80",
+          "split_3_goal_s": "39.26",
+          "split_4_hurdles_s": "38.08",
+          "split_5_to_finish_s": "5.50",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 2,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 1,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 126.28,
+          "events": [
+            {
+              "t": 93.38,
+              "x": 0.015362262725830078,
+              "y": 8.198677062988281,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 123.04,
+              "x": 0.034528255462646484,
+              "y": 2.309568405151367,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 128.34,
+              "x": 0.04412555694580078,
+              "y": -0.8002846240997314,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.15960311889648438,
+            -2.4538300037384033
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "bonus",
+          "lap_time_s": "126.22",
+          "split_1_rough_s": "23.40",
+          "split_2_stairs_s": "12.84",
+          "split_3_goal_s": "37.96",
+          "split_4_hurdles_s": "46.96",
+          "split_5_to_finish_s": "5.06",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "133.72",
+          "wall_hits": 2,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 2,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 126.22000000000001,
+          "events": [
+            {
+              "t": 84.5,
+              "x": -0.06492376327514648,
+              "y": 8.194934844970703,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 123.22,
+              "x": -0.22460317611694336,
+              "y": 2.310176372528076,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 128.18,
+              "x": -0.03385591506958008,
+              "y": -0.8046724796295166,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.007394313812255859,
+            -3.4890072345733643
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "finished",
+          "lap_time_s": "118.74",
+          "split_1_rough_s": "24.84",
+          "split_2_stairs_s": "14.10",
+          "split_3_goal_s": "38.84",
+          "split_4_hurdles_s": "35.58",
+          "split_5_to_finish_s": "5.38",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 0,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 3,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 118.74,
+          "events": [
+            {
+              "t": 88.54,
+              "x": -0.04685401916503906,
+              "y": 8.192354202270508,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 115.4,
+              "x": 0.031617164611816406,
+              "y": 2.3101885318756104,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 120.68,
+              "x": -0.002742290496826172,
+              "y": -0.8024146556854248,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.006828784942626953,
+            -2.7601325511932373
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "finished",
+          "lap_time_s": "122.64",
+          "split_1_rough_s": "25.46",
+          "split_2_stairs_s": "13.52",
+          "split_3_goal_s": "39.96",
+          "split_4_hurdles_s": "38.24",
+          "split_5_to_finish_s": "5.46",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 0,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 4,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 122.64,
+          "events": [
+            {
+              "t": 89.26,
+              "x": -0.04670286178588867,
+              "y": 8.193337440490723,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 119.22,
+              "x": 0.028661727905273438,
+              "y": 2.307762622833252,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 124.56,
+              "x": -0.026760578155517578,
+              "y": -0.8055975437164307,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.14874887466430664,
+            -2.4211227893829346
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "bonus",
+          "lap_time_s": "116.84",
+          "split_1_rough_s": "24.40",
+          "split_2_stairs_s": "12.60",
+          "split_3_goal_s": "40.54",
+          "split_4_hurdles_s": "34.02",
+          "split_5_to_finish_s": "5.28",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "123.76",
+          "wall_hits": 4,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 5,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 116.83999999999999,
+          "events": [
+            {
+              "t": 87.7,
+              "x": 0.00815439224243164,
+              "y": 8.192280769348145,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 113.7,
+              "x": 0.017757415771484375,
+              "y": 2.309875011444092,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 118.84,
+              "x": 0.047635555267333984,
+              "y": -0.8008444309234619,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.3386545181274414,
+            -3.480781316757202
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "finished",
+          "lap_time_s": "127.64",
+          "split_1_rough_s": "24.26",
+          "split_2_stairs_s": "13.56",
+          "split_3_goal_s": "38.72",
+          "split_4_hurdles_s": "45.88",
+          "split_5_to_finish_s": "5.22",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 1,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 6,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 127.64,
+          "events": [
+            {
+              "t": 87.28,
+              "x": -0.054780006408691406,
+              "y": 8.195086479187012,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 124.60000000000001,
+              "x": -0.19654417037963867,
+              "y": 2.3013696670532227,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 129.64000000000001,
+              "x": -0.017108440399169922,
+              "y": -0.8092410564422607,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.1010274887084961,
+            -2.170003652572632
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "24.46",
+          "split_2_stairs_s": "13.24",
+          "split_3_goal_s": "",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 0,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 0,
+          "respawns": 0,
+          "fail_reason": "missed 3_goal,4_hurdles",
+          "fail_x": "-0.03",
+          "fail_y": "-1.00",
+          "slot": 7,
+          "section": "high_hurdle",
+          "dnf_type": "other",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 87.22,
+              "x": -0.04583168029785156,
+              "y": 8.19563102722168,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 114.62,
+              "x": 0.020111083984375,
+              "y": 2.3057804107666016,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 119.76,
+              "x": -0.034399986267089844,
+              "y": -0.8028700351715088,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.027550220489501953,
+            -0.9935910701751709
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "",
+          "split_2_stairs_s": "",
+          "split_3_goal_s": "",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 0,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 14,
+          "respawns": 0,
+          "fail_reason": "stuck (no progress)",
+          "fail_x": "3.32",
+          "fail_y": "-0.31",
+          "slot": 8,
+          "section": "rough",
+          "dnf_type": "stuck",
+          "lap_s": null,
+          "events": [],
+          "last_live_xy": [
+            3.3190877437591553,
+            -0.3046751022338867
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "28.24",
+          "split_2_stairs_s": "14.16",
+          "split_3_goal_s": "39.82",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 4,
+          "respawns": 0,
+          "fail_reason": "fell",
+          "fail_x": "-0.27",
+          "fail_y": "5.28",
+          "slot": 9,
+          "section": "low_2",
+          "dnf_type": "fall",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 92.14,
+              "x": -0.034127235412597656,
+              "y": 8.198792457580566,
+              "section": "low_1",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.24716758728027344,
+            5.273181915283203
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "finished",
+          "lap_time_s": "117.24",
+          "split_1_rough_s": "23.18",
+          "split_2_stairs_s": "12.80",
+          "split_3_goal_s": "39.22",
+          "split_4_hurdles_s": "36.82",
+          "split_5_to_finish_s": "5.22",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 2,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 10,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 117.24000000000001,
+          "events": [
+            {
+              "t": 85.16,
+              "x": 0.002303600311279297,
+              "y": 8.192463874816895,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 114.18,
+              "x": 0.0048046112060546875,
+              "y": 2.3081929683685303,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 119.22,
+              "x": 0.030844688415527344,
+              "y": -0.8062522411346436,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.07381868362426758,
+            -3.0637266635894775
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "bonus",
+          "lap_time_s": "125.00",
+          "split_1_rough_s": "26.36",
+          "split_2_stairs_s": "14.02",
+          "split_3_goal_s": "39.28",
+          "split_4_hurdles_s": "39.94",
+          "split_5_to_finish_s": "5.40",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "133.56",
+          "wall_hits": 2,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 11,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 125.0,
+          "events": [
+            {
+              "t": 89.82000000000001,
+              "x": -0.042554378509521484,
+              "y": 8.194539070129395,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 121.66,
+              "x": 0.0426936149597168,
+              "y": 2.309555768966675,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 126.92,
+              "x": -0.01702260971069336,
+              "y": -0.8022854328155518,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.015897274017333984,
+            -3.490701913833618
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "31.12",
+          "split_2_stairs_s": "14.48",
+          "split_3_goal_s": "41.08",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 1,
+          "respawns": 0,
+          "fail_reason": "fell",
+          "fail_x": "-0.06",
+          "fail_y": "2.67",
+          "slot": 12,
+          "section": "low_3",
+          "dnf_type": "fall",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 97.18,
+              "x": -0.018898963928222656,
+              "y": 8.194055557250977,
+              "section": "low_1",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.05826568603515625,
+            2.669275999069214
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "bonus",
+          "lap_time_s": "130.92",
+          "split_1_rough_s": "28.84",
+          "split_2_stairs_s": "13.96",
+          "split_3_goal_s": "40.36",
+          "split_4_hurdles_s": "42.24",
+          "split_5_to_finish_s": "5.52",
+          "goal_scored": 1,
+          "bonus": 1,
+          "bonus_time_s": "139.60",
+          "wall_hits": 4,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 13,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 130.92,
+          "events": [
+            {
+              "t": 93.78,
+              "x": 0.016501426696777344,
+              "y": 8.194426536560059,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 127.62,
+              "x": 0.022054195404052734,
+              "y": 2.3055295944213867,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 133.02,
+              "x": 0.026201725006103516,
+              "y": -0.804581880569458,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.17009687423706055,
+            -3.4970619678497314
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "dnf",
+          "lap_time_s": "",
+          "split_1_rough_s": "24.70",
+          "split_2_stairs_s": "12.92",
+          "split_3_goal_s": "39.50",
+          "split_4_hurdles_s": "",
+          "split_5_to_finish_s": "",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 1,
+          "respawns": 0,
+          "fail_reason": "fell",
+          "fail_x": "-0.06",
+          "fail_y": "2.99",
+          "slot": 14,
+          "section": "low_3",
+          "dnf_type": "fall",
+          "lap_s": null,
+          "events": [
+            {
+              "t": 87.82000000000001,
+              "x": -0.008895397186279297,
+              "y": 8.194679260253906,
+              "section": "low_1",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            -0.07269668579101562,
+            2.984191656112671
+          ]
+        },
+        {
+          "timestamp": "2026-12-20T06:43:34",
+          "status": "finished",
+          "lap_time_s": "116.88",
+          "split_1_rough_s": "24.12",
+          "split_2_stairs_s": "13.62",
+          "split_3_goal_s": "40.26",
+          "split_4_hurdles_s": "33.56",
+          "split_5_to_finish_s": "5.32",
+          "goal_scored": 1,
+          "bonus": 0,
+          "bonus_time_s": "",
+          "wall_hits": 3,
+          "respawns": 0,
+          "fail_reason": "",
+          "fail_x": "nan",
+          "fail_y": "nan",
+          "slot": 15,
+          "section": null,
+          "dnf_type": null,
+          "lap_s": 116.88,
+          "events": [
+            {
+              "t": 87.26,
+              "x": -0.030538082122802734,
+              "y": 8.19141674041748,
+              "section": "low_1",
+              "use_residual": true
+            },
+            {
+              "t": 113.60000000000001,
+              "x": -0.012316703796386719,
+              "y": 2.3045196533203125,
+              "section": "lap_approach",
+              "use_residual": false
+            },
+            {
+              "t": 118.72,
+              "x": 0.0012359619140625,
+              "y": -0.8009727001190186,
+              "section": "high_hurdle",
+              "use_residual": true
+            }
+          ],
+          "last_live_xy": [
+            0.005034446716308594,
+            -3.2218639850616455
+          ]
+        }
+      ],
+      "finished": 11,
+      "completion_rate": 0.6875,
+      "fall_dnf": 3,
+      "stuck_dnf": 1,
+      "other_dnf": 1,
+      "bonus": 5,
+      "dnf_sections": {
+        "high_hurdle": 1,
+        "rough": 1,
+        "low_2": 1,
+        "low_3": 2
+      },
+      "mean_lap_s": 124.09818181818181,
+      "best_lap_s": 116.83999999999999
+    }
+  },
+  "paired_finish_count": 8,
+  "paired_mean_switch_minus_single_s": -45.940000000000005,
+  "paired_outcomes": {
+    "YY": 8,
+    "NY": 3,
+    "NN": 4,
+    "YN": 1
+  },
+  "protocol": {
+    "fall_mode": "dnf",
+    "respawn": false,
+    "stuck_s": 40,
+    "spawn_noise": 0.05,
+    "driver": "Safe Driver, stairs and soccer MC",
+    "blend_s": 0.16,
+    "low_entry_m": 1.2,
+    "high_entry_m": 1.2,
+    "exit_m": 0.8,
+    "policy": "base on stairs and soccer for both; residual elsewhere for Single, only in hurdle windows for Switching",
+    "action_clamp": 4
+  },
+  "raw_dir": "/root/NN10_V4/eval_switch_h2rhoi89"
+}

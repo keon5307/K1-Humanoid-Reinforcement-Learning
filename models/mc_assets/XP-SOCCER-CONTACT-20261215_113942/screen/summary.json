@@ -1,0 +1,582 @@
+{
+  "groups": {
+    "normal/offset_+0.00_speed_0.60": {
+      "episodes": 128,
+      "goals": 112,
+      "goal_rate": 0.875,
+      "wilson95": [
+        0.8065722764742785,
+        0.9215742266021404
+      ],
+      "unscored_at_release": 92,
+      "recovered": 76,
+      "recovery_rate": 0.8260869565217391,
+      "mean_time_s": 6.2734375,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "1": 128
+      }
+    },
+    "normal/offset_+0.03_speed_0.60": {
+      "episodes": 128,
+      "goals": 113,
+      "goal_rate": 0.8828125,
+      "wilson95": [
+        0.8156324042590186,
+        0.9276838176314923
+      ],
+      "unscored_at_release": 101,
+      "recovered": 86,
+      "recovery_rate": 0.8514851485148515,
+      "mean_time_s": 6.0975,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "2": 128
+      }
+    },
+    "normal/offset_+0.06_speed_0.45": {
+      "episodes": 128,
+      "goals": 101,
+      "goal_rate": 0.7890625,
+      "wilson95": [
+        0.7104917146716522,
+        0.8507878814497541
+      ],
+      "unscored_at_release": 72,
+      "recovered": 45,
+      "recovery_rate": 0.625,
+      "mean_time_s": 7.26140625,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "4": 128
+      }
+    },
+    "normal/offset_+0.06_speed_0.60": {
+      "episodes": 128,
+      "goals": 107,
+      "goal_rate": 0.8359375,
+      "wilson95": [
+        0.7621804068051546,
+        0.890117502200804
+      ],
+      "unscored_at_release": 88,
+      "recovered": 67,
+      "recovery_rate": 0.7613636363636364,
+      "mean_time_s": 6.555781250000001,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "0": 128
+      }
+    },
+    "normal/offset_+0.06_speed_0.75": {
+      "episodes": 128,
+      "goals": 112,
+      "goal_rate": 0.875,
+      "wilson95": [
+        0.8065722764742785,
+        0.9215742266021404
+      ],
+      "unscored_at_release": 110,
+      "recovered": 94,
+      "recovery_rate": 0.8545454545454545,
+      "mean_time_s": 5.9825,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "5": 128
+      }
+    },
+    "normal/offset_+0.09_speed_0.60": {
+      "episodes": 128,
+      "goals": 114,
+      "goal_rate": 0.890625,
+      "wilson95": [
+        0.8247641281996283,
+        0.9337218125049749
+      ],
+      "unscored_at_release": 92,
+      "recovered": 78,
+      "recovery_rate": 0.8478260869565217,
+      "mean_time_s": 6.28078125,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "3": 128
+      }
+    },
+    "normal/post_push": {
+      "episodes": 128,
+      "goals": 112,
+      "goal_rate": 0.875,
+      "wilson95": [
+        0.8065722764742785,
+        0.9215742266021404
+      ],
+      "unscored_at_release": 87,
+      "recovered": 71,
+      "recovery_rate": 0.8160919540229885,
+      "mean_time_s": 6.42984375,
+      "mean_walls": 0.0234375,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 62,
+        "wait": 480,
+        "align_retry": 0
+      },
+      "decisions": 0,
+      "strategies": {}
+    },
+    "stress/offset_+0.00_speed_0.60": {
+      "episodes": 128,
+      "goals": 103,
+      "goal_rate": 0.8046875,
+      "wilson95": [
+        0.7275577251368665,
+        0.8640613086127239
+      ],
+      "unscored_at_release": 91,
+      "recovered": 66,
+      "recovery_rate": 0.7252747252747253,
+      "mean_time_s": 6.95015625,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "1": 128
+      }
+    },
+    "stress/offset_+0.03_speed_0.60": {
+      "episodes": 128,
+      "goals": 113,
+      "goal_rate": 0.8828125,
+      "wilson95": [
+        0.8156324042590186,
+        0.9276838176314923
+      ],
+      "unscored_at_release": 96,
+      "recovered": 81,
+      "recovery_rate": 0.84375,
+      "mean_time_s": 6.4159375,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "2": 128
+      }
+    },
+    "stress/offset_+0.06_speed_0.45": {
+      "episodes": 128,
+      "goals": 93,
+      "goal_rate": 0.7265625,
+      "wilson95": [
+        0.6435907063413415,
+        0.7963311392673282
+      ],
+      "unscored_at_release": 80,
+      "recovered": 45,
+      "recovery_rate": 0.5625,
+      "mean_time_s": 7.9628125,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "4": 128
+      }
+    },
+    "stress/offset_+0.06_speed_0.60": {
+      "episodes": 128,
+      "goals": 109,
+      "goal_rate": 0.8515625,
+      "wilson95": [
+        0.7797712148689779,
+        0.902866131765165
+      ],
+      "unscored_at_release": 96,
+      "recovered": 77,
+      "recovery_rate": 0.8020833333333334,
+      "mean_time_s": 6.7346875,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "0": 128
+      }
+    },
+    "stress/offset_+0.06_speed_0.75": {
+      "episodes": 128,
+      "goals": 112,
+      "goal_rate": 0.875,
+      "wilson95": [
+        0.8065722764742785,
+        0.9215742266021404
+      ],
+      "unscored_at_release": 119,
+      "recovered": 103,
+      "recovery_rate": 0.865546218487395,
+      "mean_time_s": 6.373125,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "5": 128
+      }
+    },
+    "stress/offset_+0.09_speed_0.60": {
+      "episodes": 128,
+      "goals": 100,
+      "goal_rate": 0.78125,
+      "wilson95": [
+        0.7020141264304118,
+        0.8440957508769025
+      ],
+      "unscored_at_release": 105,
+      "recovered": 77,
+      "recovery_rate": 0.7333333333333333,
+      "mean_time_s": 7.26359375,
+      "mean_walls": 0.0,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 0,
+        "wait": 0,
+        "align_retry": 0
+      },
+      "decisions": 128,
+      "strategies": {
+        "3": 128
+      }
+    },
+    "stress/post_push": {
+      "episodes": 128,
+      "goals": 112,
+      "goal_rate": 0.875,
+      "wilson95": [
+        0.8065722764742785,
+        0.9215742266021404
+      ],
+      "unscored_at_release": 97,
+      "recovered": 81,
+      "recovery_rate": 0.8350515463917526,
+      "mean_time_s": 6.63203125,
+      "mean_walls": 0.0234375,
+      "falls": 0,
+      "retry_count": 0,
+      "action_counts": {
+        "push": 59,
+        "wait": 446,
+        "align_retry": 0
+      },
+      "decisions": 0,
+      "strategies": {}
+    }
+  },
+  "checks": [
+    {
+      "folder": "screen_normal_220101_offset_+0.06_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.0
+    },
+    {
+      "folder": "screen_normal_220101_offset_+0.00_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.0022068023681640625
+    },
+    {
+      "folder": "screen_normal_220101_offset_+0.03_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.0013710260391235352
+    },
+    {
+      "folder": "screen_normal_220101_offset_+0.09_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.0022077560424804688
+    },
+    {
+      "folder": "screen_normal_220101_offset_+0.06_speed_0.45",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.00220489501953125
+    },
+    {
+      "folder": "screen_normal_220101_offset_+0.06_speed_0.75",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.0022068023681640625
+    },
+    {
+      "folder": "screen_normal_220101_post_push",
+      "initial_max_abs": 0.0,
+      "common_decisions": 0,
+      "decision_context_max_abs": null
+    },
+    {
+      "folder": "screen_stress_220101_offset_+0.06_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.0
+    },
+    {
+      "folder": "screen_stress_220101_offset_+0.00_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.020000000000000018
+    },
+    {
+      "folder": "screen_stress_220101_offset_+0.03_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.00035381317138671875
+    },
+    {
+      "folder": "screen_stress_220101_offset_+0.09_speed_0.60",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.003658294677734375
+    },
+    {
+      "folder": "screen_stress_220101_offset_+0.06_speed_0.45",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.020000000000000018
+    },
+    {
+      "folder": "screen_stress_220101_offset_+0.06_speed_0.75",
+      "initial_max_abs": 0.0,
+      "common_decisions": 128,
+      "decision_context_max_abs": 0.020000000000000018
+    },
+    {
+      "folder": "screen_stress_220101_post_push",
+      "initial_max_abs": 0.0,
+      "common_decisions": 0,
+      "decision_context_max_abs": null
+    }
+  ],
+  "progress": [],
+  "wall_clock_s": 281.5247412210001,
+  "best_fixed_index": 2,
+  "best_fixed": "offset_+0.03_speed_0.60",
+  "paired": {
+    "normal": {
+      "n": 128,
+      "baseline_goals": 107,
+      "hindsight_union_goals": 128,
+      "comparisons": {
+        "offset_+0.00_speed_0.60": {
+          "goals": 112,
+          "rescues": 20,
+          "losses": 15
+        },
+        "offset_+0.03_speed_0.60": {
+          "goals": 113,
+          "rescues": 18,
+          "losses": 12
+        },
+        "offset_+0.09_speed_0.60": {
+          "goals": 114,
+          "rescues": 15,
+          "losses": 8
+        },
+        "offset_+0.06_speed_0.45": {
+          "goals": 101,
+          "rescues": 12,
+          "losses": 18
+        },
+        "offset_+0.06_speed_0.75": {
+          "goals": 112,
+          "rescues": 15,
+          "losses": 10
+        },
+        "post_push": {
+          "goals": 112,
+          "rescues": 5,
+          "losses": 0
+        }
+      }
+    },
+    "stress": {
+      "n": 128,
+      "baseline_goals": 109,
+      "hindsight_union_goals": 128,
+      "comparisons": {
+        "offset_+0.00_speed_0.60": {
+          "goals": 103,
+          "rescues": 17,
+          "losses": 23
+        },
+        "offset_+0.03_speed_0.60": {
+          "goals": 113,
+          "rescues": 16,
+          "losses": 12
+        },
+        "offset_+0.09_speed_0.60": {
+          "goals": 100,
+          "rescues": 10,
+          "losses": 19
+        },
+        "offset_+0.06_speed_0.45": {
+          "goals": 93,
+          "rescues": 9,
+          "losses": 25
+        },
+        "offset_+0.06_speed_0.75": {
+          "goals": 112,
+          "rescues": 14,
+          "losses": 11
+        },
+        "post_push": {
+          "goals": 112,
+          "rescues": 4,
+          "losses": 1
+        }
+      }
+    }
+  },
+  "contact_only_union": {
+    "normal": {
+      "n": 128,
+      "baseline_goals": 107,
+      "hindsight_union_goals": 128,
+      "comparisons": {
+        "offset_+0.00_speed_0.60": {
+          "goals": 112,
+          "rescues": 20,
+          "losses": 15
+        },
+        "offset_+0.03_speed_0.60": {
+          "goals": 113,
+          "rescues": 18,
+          "losses": 12
+        },
+        "offset_+0.09_speed_0.60": {
+          "goals": 114,
+          "rescues": 15,
+          "losses": 8
+        },
+        "offset_+0.06_speed_0.45": {
+          "goals": 101,
+          "rescues": 12,
+          "losses": 18
+        },
+        "offset_+0.06_speed_0.75": {
+          "goals": 112,
+          "rescues": 15,
+          "losses": 10
+        }
+      }
+    },
+    "stress": {
+      "n": 128,
+      "baseline_goals": 109,
+      "hindsight_union_goals": 128,
+      "comparisons": {
+        "offset_+0.00_speed_0.60": {
+          "goals": 103,
+          "rescues": 17,
+          "losses": 23
+        },
+        "offset_+0.03_speed_0.60": {
+          "goals": 113,
+          "rescues": 16,
+          "losses": 12
+        },
+        "offset_+0.09_speed_0.60": {
+          "goals": 100,
+          "rescues": 10,
+          "losses": 19
+        },
+        "offset_+0.06_speed_0.45": {
+          "goals": 93,
+          "rescues": 9,
+          "losses": 25
+        },
+        "offset_+0.06_speed_0.75": {
+          "goals": 112,
+          "rescues": 14,
+          "losses": 11
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "stage": "train",
+  "actor_sha256": "9412f62431693cbc85a2eda47c0f77511c04a5621bc63c41b074e2abe010d90c",
+  "actor_parity_max_abs": 9.5367431640625e-06,
+  "actions": [
+    [
+      0.06,
+      0.6
+    ],
+    [
+      0.0,
+      0.6
+    ],
+    [
+      0.03,
+      0.6
+    ],
+    [
+      0.09,
+      0.6
+    ],
+    [
+      0.06,
+      0.45
+    ],
+    [
+      0.06,
+      0.75
+    ]
+  ],
+  "bins": {
+    "relative_x_m": 0.05,
+    "yaw_rad": 0.12,
+    "ball_x_m": 0.04
+  },
+  "envs": 256,
+  "batches": 8,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "reward": "goal +1, failure -1",
+  "state": "before task 2",
+  "method": "contextual bandit, epsilon-greedy, sample-mean terminal reward update",
+  "seed_screen": 220101,
+  "seed_train_base": 230000,
+  "seed_selection": 240001,
+  "seed_eval": [
+    250001,
+    250002
+  ]
+}

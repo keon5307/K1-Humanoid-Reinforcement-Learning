@@ -1,0 +1,65 @@
+{
+  "baseline": {
+    "text": "runs: 32   lap completed: 26/32   goal scored: 26/32   bonus: 0/32\nlap time [s]: mean 109.9  std 10.0  min 95.8  max 139.0   (1.83 min)\nmean splits [s]: 1_rough 20.8  2_stairs 13.7  3_goal 40.5  4_hurdles 29.3  5_to_finish 5.7\nwall hits: mean 3.3 (max 11)   respawns: mean 0.5 (max 3)\n  2 x dnf: stuck (no progress)\n  4 x dnf: missed 3_goal,4_hurdles",
+    "assigned": 32,
+    "recorded": 32,
+    "goals": 26,
+    "completed": 26,
+    "wall_hits": 106,
+    "respawns": 15,
+    "decision_count": 30,
+    "unvisited_decisions": 0,
+    "actions": {
+      "0": 30
+    },
+    "initial_max_abs": 0.0,
+    "wall_clock_s": 216.4978016899995
+  },
+  "best_fixed": {
+    "text": "runs: 32   lap completed: 25/32   goal scored: 27/32   bonus: 0/32\nlap time [s]: mean 110.7  std 14.5  min 99.4  max 157.9   (1.85 min)\nmean splits [s]: 1_rough 20.0  2_stairs 14.0  3_goal 39.9  4_hurdles 31.1  5_to_finish 5.6\nwall hits: mean 4.1 (max 16)   respawns: mean 0.5 (max 2)\n  5 x dnf: missed 3_goal,4_hurdles\n  1 x dnf: stuck (no progress)\n  1 x dnf: lap timeout",
+    "assigned": 32,
+    "recorded": 32,
+    "goals": 27,
+    "completed": 25,
+    "wall_hits": 130,
+    "respawns": 16,
+    "decision_count": 32,
+    "unvisited_decisions": 0,
+    "actions": {
+      "2": 32
+    },
+    "initial_max_abs": 0.0,
+    "wall_clock_s": 260.7151211959999
+  },
+  "mc27": {
+    "text": "runs: 32   lap completed: 25/32   goal scored: 26/32   bonus: 0/32\nlap time [s]: mean 110.9  std 11.4  min 97.7  max 155.2   (1.85 min)\nmean splits [s]: 1_rough 21.2  2_stairs 14.0  3_goal 40.5  4_hurdles 29.8  5_to_finish 5.5\nwall hits: mean 3.3 (max 10)   respawns: mean 0.4 (max 1)\n  6 x dnf: missed 3_goal,4_hurdles\n  1 x dnf: stuck (no progress)",
+    "assigned": 32,
+    "recorded": 32,
+    "goals": 26,
+    "completed": 25,
+    "wall_hits": 105,
+    "respawns": 12,
+    "decision_count": 0,
+    "unvisited_decisions": 0,
+    "actions": {},
+    "initial_max_abs": 0.0,
+    "wall_clock_s": 293.10103686100047
+  },
+  "bandit": {
+    "text": "runs: 32   lap completed: 28/32   goal scored: 28/32   bonus: 0/32\nlap time [s]: mean 110.1  std 10.6  min 97.9  max 152.3   (1.83 min)\nmean splits [s]: 1_rough 20.9  2_stairs 13.6  3_goal 39.8  4_hurdles 30.4  5_to_finish 5.4\nwall hits: mean 3.8 (max 14)   respawns: mean 0.4 (max 2)\n  4 x dnf: missed 3_goal,4_hurdles",
+    "assigned": 32,
+    "recorded": 32,
+    "goals": 28,
+    "completed": 28,
+    "wall_hits": 122,
+    "respawns": 14,
+    "decision_count": 32,
+    "unvisited_decisions": 0,
+    "actions": {
+      "2": 19,
+      "1": 13
+    },
+    "initial_max_abs": 0.0,
+    "wall_clock_s": 278.1576634840003
+  }
+}
